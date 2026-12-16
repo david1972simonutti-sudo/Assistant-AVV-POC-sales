@@ -7,6 +7,9 @@
 3. Remplir la grille `referentiel/grilles-prix/grille-2026-12-16-v0.md`, puis la renommer
    avec sa date d'effet réelle et passer son statut à `validée`.
 4. Faire valider `.claude/skills/profil-client/profils.md` par l'équipe.
+5. Remplir à la main `referentiel/couts-unitaires/couts-unitaires-2026-12-16-v0.csv`
+   (valeur, source, date), puis le faire valider. Le classeur TCO d'une opportunité se
+   génère avec `.claude/skills/cout-solution/scripts/generer_classeur_tco.py` (Python 3 + openpyxl).
 
 ## Utilisation
 | Commande | Effet |
@@ -17,6 +20,7 @@
 | `/go-no-go 2027-ACME-DATA` | Fiche de décision argumentée |
 | `/passer-en-poc 2027-ACME-DATA` | Contrôle la sortie d'AVV et démarre le cadrage du POC |
 | `/passer-en-ao 2027-ACME-DATA` | Récupère les acquis et lance l'analyse du DCE |
+| `/cout-solution 2027-ACME-DATA` | Coût complet de la solution, variantes, modèle de vente recommandé |
 
 Les skills `avv`, `poc`, `reponse-ao`, `profil-client` et `modele-economique` se chargent
 d'eux-mêmes selon la demande, ou à la main avec `/avv`, `/poc`, etc.
@@ -31,10 +35,12 @@ CLAUDE.md                     règles communes et process
     avv/ poc/ reponse-ao/     les 3 phases
     cadrage-echange/          qui me parle + collecte des données du modèle économique
     profil-client/            adaptation au lecteur (côté client)
+    cout-solution/            coût complet par solution, variantes, règles vers le modèle de vente
     modele-economique/        choix du modèle et chiffrage
     nouvelle-opportunite/ go-no-go/ passer-en-poc/ passer-en-ao/   commandes
   agents/                     relecteurs
-referentiel/grilles-prix/     grilles datées et versionnées
+referentiel/grilles-prix/     grilles de prix (vente) datées et versionnées
+referentiel/couts-unitaires/  tableau des coûts moyens unitaires (revient), rempli à la main
 opportunites/_modele/         modèle de dossier d'opportunité
 ```
 

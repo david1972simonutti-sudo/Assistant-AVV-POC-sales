@@ -45,12 +45,16 @@ qu'elle soit notée comme décision dans le journal.
 Skills transverses, à appeler dans toutes les phases :
 - `cadrage-echange` : identifier l'interlocuteur et conduire la collecte des données d'entrée du modèle économique.
 - `profil-client` : adapter le discours à chaque lecteur (DSI, métier, achats, direction…).
+- `cout-solution` : établir le coût complet (TCO) propre à chaque solution, comparer les variantes
+  et en déduire le modèle de vente le plus simple pour le client et le plus rentable. Méthode de référence,
+  à dérouler **avant** `modele-economique`.
 - `modele-economique` : choisir et chiffrer un modèle de prix à partir de la grille en vigueur.
 
 ## Règles non négociables
 
 1. **Aucun chiffre inventé.** Tout prix, taux, TJM, remise ou marge vient de la grille
-   en vigueur dans `referentiel/grilles-prix/` (la plus récente dont la date d'effet est
+   en vigueur dans `referentiel/grilles-prix/`. Tout coût de revient (CJM, tarif fournisseur)
+   vient du tableau en vigueur dans `referentiel/couts-unitaires/` (la plus récente dont la date d'effet est
    passée) ou d'une saisie explicite de l'utilisateur. Cite la version de grille utilisée.
    S'il manque une valeur, écris `[À COMPLÉTER : …]` et pose la question.
 2. **Aucun fait client inventé.** Distingue toujours *fait constaté* (avec source),

@@ -83,6 +83,18 @@
 | H2 | | Manquante | | |
 | H3 | | Manquante | | |
 
+## Coût de la solution
+
+> Méthode : skill `cout-solution`. Détail : `livrables/<phase>/cout-solution.md` et `tco-<code>.xlsx`.
+
+- Archétypes (SaaS, IA, INT, ONP) par brique :
+- Tableau de coûts unitaires utilisé (fichier et version) :
+- Inducteur principal :
+- Coût complet sur la durée (bas / central / haut) :
+- Part fixe / variable (central) :
+- Variante de solution recommandée et point de bascule :
+- Métrique et forme de prix recommandées :
+
 ## Modèle économique
 
 - Modèle(s) retenu(s) : Forfait / Régie / Abonnement / À l'usage / Mixte

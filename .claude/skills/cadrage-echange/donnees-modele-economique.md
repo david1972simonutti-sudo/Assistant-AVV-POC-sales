@@ -32,6 +32,8 @@
 | C3 | Variabilité (saisonnalité, pics, incertitude sur la croissance) | Usage vs abonnement, plafonds | Non | Avant-vente, Architecte |
 
 ## D. Coûts et charge internes
+> Le détail poste par poste se collecte avec le skill `cout-solution` (catalogue des postes
+> et inducteurs, questions par archétype de solution).
 | ID | Donnée | Pourquoi | Bloquant | Qui |
 |---|---|---|---|---|
 | D1 | Charge estimée par profil et par phase | Base de tout modèle | Oui | Chef de projet |

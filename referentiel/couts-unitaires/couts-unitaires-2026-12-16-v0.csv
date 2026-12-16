@@ -1,0 +1,25 @@
+﻿# version: v0
+# date_effet: 2026-12-16
+# statut: brouillon
+# validee_par:
+# date_validation:
+# devise: EUR
+# hors_taxes: true
+code;categorie;libelle;postes;unite;valeur;type_source;source;fournisseur_offre;date_releve;remarques
+CJM-CP;Interne;Coût journalier chargé – chef de projet;P-02, R-05;jour;;Donnée interne;;;;Coût de revient, pas prix de vente. Préciser s'il inclut les frais de structure
+CJM-ARC;Interne;Coût journalier chargé – architecte;P-01, P-04, R-06;jour;;Donnée interne;;;;
+CJM-DEV;Interne;Coût journalier chargé – développeur / consultant;P-03, P-05, P-06;jour;;Donnée interne;;;;
+CJM-EXP;Interne;Coût journalier chargé – expert;P-01, I-06, I-09;jour;;Donnée interne;;;;
+CJM-SUP;Interne;Coût journalier chargé – support aux utilisateurs;R-01;jour;;Donnée interne;;;;
+CJM-EXPL;Interne;Coût journalier chargé – exploitation / astreinte;R-04;jour;;Donnée interne;;;;
+CJM-ST;Achat;Coût journalier d'achat – sous-traitant;E-01;jour;;Contrat ou devis;;;;Une ligne par contrat si plusieurs
+CLD-CALC;Fournisseur;Calcul – instance de référence;C-01;instance-heure;;Tarif public ou contrat;;[fournisseur, région, type d'instance];;Ne pas faire de moyenne entre fournisseurs : une ligne par offre réellement utilisée
+CLD-STO;Fournisseur;Stockage objet – classe standard;C-02;Go-mois;;Tarif public ou contrat;;[fournisseur, région, classe];;
+CLD-BDD;Fournisseur;Base de données managée – instance de référence;C-03;instance-heure;;Tarif public ou contrat;;[fournisseur, région, gamme];;
+CLD-EGR;Fournisseur;Transfert de données sortant;C-04;Go;;Tarif public ou contrat;;[fournisseur, région, palier];;Tarif par paliers chez la plupart des fournisseurs
+CLD-OBS;Fournisseur;Observabilité – ingestion de journaux;C-07;Go ingéré;;Tarif public ou contrat;;[outil];;
+IA-TOK-IN;Fournisseur;Modèle d'IA – tokens en entrée;I-01;million de tokens;;Tarif public ou contrat;;[fournisseur, modèle, version];;Une ligne par modèle envisagé
+IA-TOK-OUT;Fournisseur;Modèle d'IA – tokens en sortie;I-01;million de tokens;;Tarif public ou contrat;;[fournisseur, modèle, version];;
+IA-TOK-CACHE;Fournisseur;Modèle d'IA – tokens lus en cache;I-01;million de tokens;;Tarif public ou contrat;;[fournisseur, modèle, version];;Si le fournisseur le propose
+IA-EMB;Fournisseur;Modèle d'embeddings;I-05;million de tokens;;Tarif public ou contrat;;[fournisseur, modèle];;
+IA-GPU;Fournisseur;GPU loué;I-03, I-04;GPU-heure;;Tarif public ou contrat;;[fournisseur, région, type de GPU];;

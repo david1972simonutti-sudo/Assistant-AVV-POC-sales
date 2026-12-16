@@ -17,6 +17,11 @@ complétude est « Incomplet », ne propose pas de modèle : lance `cadrage-echa
 collecter les données manquantes. Si elle est « Exploitable avec hypothèses », liste ces
 hypothèses dans le livrable.
 
+Lis aussi `livrables/<phase>/cout-solution.md` (skill `cout-solution`). S'il n'existe pas,
+lance d'abord `cout-solution` : on ne choisit pas un modèle de vente sans connaître la
+structure de coûts (fixe / variable, inducteur principal) ni le coût complet par scénario.
+Le test de rentabilité se fait selon `cout-solution/regles-modele-vente.md`, section 5.
+
 ## 1. Trouver la grille en vigueur
 1. Liste les fichiers de `referentiel/grilles-prix/` (format `grille-AAAA-MM-JJ-vN.md`).
 2. Retiens la grille dont le `statut` est `validée` et dont la `date_effet` est la plus
@@ -35,6 +40,8 @@ Utilise [modeles-prix.md](modeles-prix.md) pour comparer les modèles au regard 
 - du profil de l'acheteur (`profil-client`) et de ses contraintes budgétaires ;
 - de la phase (POC, projet, exploitation) ;
 - du format imposé (en AO, le BPU/DPGF impose souvent le modèle : ne pas le contester dans l'offre, poser la question à l'acheteur si besoin).
+
+- de la structure de coûts et de la métrique recommandées par `cout-solution`.
 
 Présente **au plus deux options** avec leurs avantages et risques, et recommande-en une.
 
